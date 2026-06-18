@@ -1,0 +1,35 @@
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Build artifacts / caches
+.cleanup_trash_*/
+.cleanup_backup_*.zip
+*.log
+*.tsbuildinfo
+
+# Telegram bot
+telegram-bot/node_modules/
+telegram-bot/.next/
+telegram-bot/dist/
+telegram-bot/build/
+telegram-bot/coverage/
+telegram-bot/*.tsbuildinfo
+telegram-bot/ts-stderr.txt
+telegram-bot/ts-stdout.txt
+telegram-bot/vitest-stderr.txt
+telegram-bot/vitest-stdout.txt
+
+# Old screenshots (v8 development)
+docs/screenshots_v8/
+docs/screenshots_v9/
+
+# Vercel
+.vercel/
+
+# Env
+.env
+.env.local
+.env.*.local
